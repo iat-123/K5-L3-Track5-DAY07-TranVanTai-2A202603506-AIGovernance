@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,DUNG_CO_DIEU_KIEN,"Nhãn đáng tin; điều khoản chung chưa đủ, chỉ dùng được khi có cơ sở pháp lý bổ sung trước lúc huấn luyện",nguon=S1A_APP,"Tạm loại toàn bộ 900 hồ sơ cho tới khi đủ điều kiện: Chờ Pháp chế xác nhận cơ sở pháp lý cho mục đích huấn luyện trước khi đưa vào tập; Xin đồng ý bổ sung từ ứng viên; chỉ đưa vào tập hồ sơ đã đồng ý"
+S1B_APP,DUNG_CO_DIEU_KIEN,"Có đồng ý riêng và nhãn đáng tin, nhưng 23 hồ sơ đã phản đối huấn luyện phải bị loại khỏi tập; ô đồng ý chỉ cho phép dùng hồ sơ đã ẩn tên, nên phải ẩn tên trước khi dùng",phan_doi_huan_luyen=co,"Ẩn tên (bỏ ho_ten) trước khi đưa vào tập, đúng nội dung ô đồng ý"
+S2_MOI_GIOI,LOAI,"Không có bằng chứng đồng ý, mục đích ban đầu không rõ; nhãn do môi giới tự gán và gần như không liên quan năng lực (-0,11)",,Báo Pháp chế xem lại hợp đồng mua hoặc hợp đồng sáp nhập
+S3_DOI_TAC,LOAI,"Hợp đồng chỉ ghi ""phục vụ vận hành"", không có đồng ý cho huấn luyện; nhãn theo tiêu chí của hãng cũ, khác CaseCo",,Báo Pháp chế xem lại hợp đồng mua hoặc hợp đồng sáp nhập
