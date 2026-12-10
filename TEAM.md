@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | iat-123 | | | Làm toàn bộ: ba chu trình, Lab 7 (Lab A, Lab B), mục Quản trị AI của Charter |
+| 1 | iat-123 | Trần Văn Tài | 2A202603506 | Làm toàn bộ: ba chu trình, Lab 7 (Lab A, Lab B), mục Quản trị AI của Charter |
 
 ## Vai trong ba chu trình và Lab 7
 
